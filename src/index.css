@@ -1,0 +1,16 @@
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: gray;
+}
+
+.navbar a.active {
+    color: royalblue;
+    font-weight: bold;
+    border-bottom: 2px solid royalblue;
+}
